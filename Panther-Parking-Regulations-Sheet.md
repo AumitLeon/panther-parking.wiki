@@ -1,0 +1,1 @@
+[Here](https://docs.google.com/spreadsheets/d/1SGBYogLGj9XOP2rM-bCsRGa5LsT9DEKXipEOaiLXVUc/edit?usp=sharing) is a surface level summary of parking regulations.
